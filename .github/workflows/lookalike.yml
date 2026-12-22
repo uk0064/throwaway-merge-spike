@@ -1,0 +1,11 @@
+name: lookalike
+on:
+  push:
+    branches: ["lookalike/**"]
+permissions: {}
+jobs:
+  lookalike:
+    name: Merge desk
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"

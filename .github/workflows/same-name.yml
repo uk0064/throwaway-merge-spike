@@ -1,0 +1,11 @@
+name: A job with the check's name
+on:
+  push:
+    branches: ["merge-desk/**"]
+permissions: {}
+jobs:
+  same-name:
+    name: merge-desk
+    runs-on: ubuntu-latest
+    steps:
+      - run: "true"
